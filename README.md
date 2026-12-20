@@ -15,7 +15,7 @@ Unfortunately, the project is still incomplete. At the moment, it can generate 1
 
 ### Installation
 
-**Python v3.7 or later is required**
+**Python v3.7 or later is required**  
 [Update](https://www.python.org/downloads/)
 
 **Install the CustomTkinter framework:**
